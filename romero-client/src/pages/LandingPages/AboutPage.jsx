@@ -1,5 +1,5 @@
 
-import Button from '../components/Button';
+import Button from '../../components/Button';
 
 
 const AboutPage = () => {
@@ -173,7 +173,7 @@ const AboutPage = () => {
                                     className="h-full w-full object-cover"
                                 />
                             </div>
-                            
+
                         </div>
                         <Button className="mt-5">View Section</Button>
                     </div>

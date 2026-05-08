@@ -1,4 +1,4 @@
-import Button from '../components/Button';
+import Button from '../../components/Button';
 
 const HomePage = () => {
     return (
@@ -98,8 +98,8 @@ const HomePage = () => {
                             Product Catalog
                         </h3>
                         <p className="mt-3 text-sm leading-6 text-zinc-600">
-                            A simple and responsive product catalog platform showcasing 
-                            organized product listings, category filtering, and a clean 
+                            A simple and responsive product catalog platform showcasing
+                            organized product listings, category filtering, and a clean
                             user-friendly browsing experience.
                         </p>
                         <p className="mt- text-sm leading-12 text-zinc-600">
@@ -122,7 +122,7 @@ const HomePage = () => {
                             Bull Ex Mobile Application
                         </h3>
                         <p className="mt-3 text-sm leading-6 text-zinc-600">
-                            E-Commerce Mobile Application designed to deliver a smooth and seamless shopping experience with easy navigation, 
+                            E-Commerce Mobile Application designed to deliver a smooth and seamless shopping experience with easy navigation,
                             user-friendly interfaces, and cart management.
                         </p>
                         <p className="mt- text-sm leading-12 text-zinc-600">
@@ -146,7 +146,7 @@ const HomePage = () => {
                             Bull Ex Website Application
                         </h3>
                         <p className="mt-3 text-sm leading-6 text-zinc-600">
-                            A web-based shopping platform focused on providing convenient product discovery, 
+                            A web-based shopping platform focused on providing convenient product discovery,
                             organized browsing, and a streamlined cart experience for online customers.
                         </p>
                         <p className="mt- text-sm leading-12 text-zinc-600">

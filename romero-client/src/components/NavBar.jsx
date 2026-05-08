@@ -4,18 +4,20 @@ import { FaHome, FaUser, FaNewspaper } from "react-icons/fa";
 const links = [
     { label: <FaHome />, to: "/" },
     { label: <FaUser />, to: "/about" },
-    { label: <FaNewspaper />, to: "/articles" }
+    { label: <FaNewspaper />, to: "/articles" },
+    { label: 'Sign In', to: '/auth/signin' },
+    { label: 'Sign Up', to: '/auth/signup' },
 ];
 
 const navLinkClassName = ({ isActive }) =>
     [
         "relative flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-md",
-        "transition-all duration-100 transform", 
+        "transition-all duration-100 transform",
         isActive
             ? "text-white bg-zinc-900 shadow-[0_0_10px_rgba(0,0,0,0.6)] scale-105"
             : "text-zinc-400 hover:text-white hover:bg-zinc-800/60 hover:shadow-[0_0_8px_rgba(255,255,255,0.1)] hover:scale-105",
     ].join(" ");
-    
+
 const NavBar = () => {
     return (
         <header className="fixed inset-x-0 top-0 z-50 border-b-2 border-zinc-900 bg-zinc-100/95 backdrop-blur">

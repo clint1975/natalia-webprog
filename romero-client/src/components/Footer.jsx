@@ -25,7 +25,7 @@ const Footer = () => {
                         to="/"
                         className="transition hover:text-black hover:underline"
                     >
-                        Home 
+                        Home
                     </Link>
 
                     <span>|</span>
