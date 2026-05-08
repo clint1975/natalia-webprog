@@ -1,4 +1,6 @@
+
 import Button from '../components/Button';
+
 
 const AboutPage = () => {
     return (
@@ -8,16 +10,12 @@ const AboutPage = () => {
                 <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
                     <div className="flex items-center justify-center">
                         <img
-                            src="/src/assets/prof pic.jpg"
+                            src="/src/assets/img/prof pic.jpg"
                             alt="Profile Picture"
                             className="w-72 h-72 object-cover rounded-full border-4 border-black shadow-md"
                         />
                     </div>
                     <div>
-                        {/* <p className=" mb-3 text-[11px] font-semibold uppercase
-                 tracking-[0.28em] text-zinc-500">
-                            About Section
-                        </p> */}
                         <h1 className="max-w-xl text-3xl font-bold 
             leading-7 text-zinc-900 sm:text-4xl">
                             About Me
@@ -146,7 +144,7 @@ const AboutPage = () => {
                             <div className="flex aspect-square items-center justify-
                             center rounded-[1.25rem] bg-zinc-200">
                                 <img
-                                    src="src/assets/gpt.jpg"
+                                    src="src/assets/img/gpt.jpg"
                                     alt="ChatGPT"
                                     className="h-full w-full object-cover"
                                 />
@@ -154,7 +152,7 @@ const AboutPage = () => {
                             <div className="flex aspect-square items-center justify-
                             center rounded-[1.25rem] bg-zinc-200">
                                 <img
-                                    src="src/assets/cat.jpg"
+                                    src="src/assets/img/cat.jpg"
                                     alt="Crying Cat"
                                     className="h-full w-full object-cover"
                                 />
@@ -162,7 +160,7 @@ const AboutPage = () => {
                             <div className="flex aspect-square items-center justify-
                             center rounded-[1.25rem] bg-zinc-200">
                                 <img
-                                    src="src/assets/workspace.jpg"
+                                    src="src/assets/img/workspace.jpg"
                                     alt="workspace"
                                     className="h-full w-full object-cover"
                                 />
@@ -170,7 +168,7 @@ const AboutPage = () => {
                             <div className="flex aspect-square items-center justify-
                             center rounded-[1.25rem] bg-zinc-200">
                                 <img
-                                    src="src/assets/quote.jpg"
+                                    src="src/assets/img/quote.jpg"
                                     alt="quote"
                                     className="h-full w-full object-cover"
                                 />

@@ -24,7 +24,7 @@ const NavBar = () => {
 
                     <div className="space-y-0.5">
                         <img
-                            src="/src/assets/logo.png"
+                            src="/src/assets/img/logo.png"
                             alt="C&R Logo"
                             className="h-10 w-auto object-contain"
                         />
@@ -43,7 +43,6 @@ const NavBar = () => {
                                 {link.label}
                             </NavLink>
 
-                            {/* Divider (only if not last item) */}
                             {index < links.length - 1 && (
                                 <span className="mx-6 h-5 w-[1.5px] bg-zinc-500"></span>
                             )}

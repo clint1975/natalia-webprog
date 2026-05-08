@@ -31,7 +31,7 @@ const HomePage = () => {
                     </div>
                     <div className="flex items-center justify-center">
                         <img
-                            src="/src/assets/picture about.png"
+                            src="/src/assets/img/picture about.png"
                             alt="Profile Picture"
                             className="w-72 h-72 object-cover rounded-full border-4 border-black shadow-md"
                         />
@@ -88,7 +88,7 @@ const HomePage = () => {
                     <article className="rounded-3xl border-2 border-zinc-900 bg-zinc-100 p-4">
                         <div className="flex aspect-[4/3] items-center justify-center rounded-[1.25rem] bg-zinc-200">
                             <img
-                                src="src/assets/Simple Product Catalog.png"
+                                src="src/assets/img/Simple Product Catalog.png"
                                 alt="Simple Product Catalog"
                                 className="h-full w-full object-cover"
                             />
@@ -113,7 +113,7 @@ const HomePage = () => {
                     <article className="rounded-3xl border-2 border-zinc-900 bg-zinc-100 p-4">
                         <div className="flex aspect-[4/3] items-center justify-center rounded-[1.25rem] bg-zinc-200">
                             <img
-                                src="src/assets/Bull Ex Mobile App.png"
+                                src="src/assets/img/Bull Ex Mobile App.png"
                                 alt="Simple Product Catalog"
                                 className="h-full w-full object-cover"
                             />
@@ -136,7 +136,7 @@ const HomePage = () => {
                     <article className="rounded-3xl border-2 border-zinc-900 bg-zinc-100 p-4">
                         <div className="flex aspect-[4/3] items-center justify-center rounded-[1.25rem] bg-zinc-200">
                             <img
-                                src="src/assets/Bull Ex Web App.png"
+                                src="src/assets/img/Bull Ex Web App.png"
                                 alt="Simple Product Catalog"
                                 className="h-full w-full object-cover"
                             />
